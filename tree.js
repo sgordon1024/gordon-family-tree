@@ -1,78 +1,179 @@
-
-(()=>{
-const data={"people":[{"id":"diane-bradley","name":"Diane O. Nielson Bradley","role":"Historical Nielson\u2013Bradley branch","evidence":"Published obituary and census","year":"Born 1938","branch":"mom","sources":[]},{"id":"maternal-grandfather","name":"Truman Wayne Doyle (Oklahoma candidate)","role":"Oklahoma identity candidate; connection to the maternal line is unproved","evidence":"Public Oklahoma records support the candidate\u2019s identity, not the relationship to this family.","year":"Oklahoma candidate: 1934\u20132010","branch":"mom","sources":[["Oklahoma public death index \u00b7 Truman Wayne Doyle","https://ok2explore.health.ok.gov/app/deathsearch"]]},{"id":"oliver-w-parker","name":"Oliver W. Parker","role":"Historical Parker branch","evidence":"Obituary index + census","year":"Born c. 1898","branch":"dad","sources":[]},{"id":"olive-lucile-parker","name":"Olive Lucile Parker","role":"Historical Parker branch","evidence":"Marriage + obituary indexes","year":"Born c. 1908","branch":"dad","sources":[]},{"id":"carl-nielson","name":"Carl Clifford Nielsen","role":"Historical Nielson branch","evidence":"Original census + marriage index","year":"Born 1907","branch":"mom","sources":[["1933 Steele County marriage index \u00b7 O-246-NCCKOI","https://moms.mn.gov/"]]},{"id":"ordena-nielson","name":"Ordena Kruckeburg Nielson","role":"Historical Nielson branch","evidence":"Diane\u2019s obituary","year":"Birth year unknown","branch":"mom","sources":[["1933 Steele County marriage index \u00b7 O-246-NCCKOI","https://moms.mn.gov/"]]},{"id":"extended-duane-dale-nielsen","name":"Duane Dale Nielsen","role":"Historical Nielsen branch","evidence":"Obituary evidence","year":"1943\u20132012","branch":"mom","sources":[]},{"id":"extended-delvin-lee-nielsen","name":"Delvin Lee Nielsen","role":"Historical Nielsen branch","evidence":"Obituary evidence","year":"1940\u20132005","branch":"mom","sources":[]},{"id":"extended-delorma-albert-kruckeberg","name":"Delorma Albert Kruckeberg","role":"Possible father of Ordena","evidence":"County history + birth transcription; link to Ordena provisional","year":"Born c. 1885","branch":"mom","sources":[]},{"id":"extended-minnie-vietze","name":"Minnie Vietze","role":"Possible mother of Ordena","evidence":"Unconfirmed connection","year":"Born c. 1886","branch":"mom","sources":[]},{"id":"extended-henry-kruckeberg","name":"Henry Kruckeberg","role":"Probable father of Delorma","evidence":"Original census + published history; broader link provisional","year":"Born 1858","branch":"mom","sources":[["1870 census \u00b7 Aurora Township, household 44","https://archive.org/details/populationschedu0716unit/page/n404/mode/1up"],["1860 census \u00b7 Aurora Township, p. 9","https://archive.org/details/populationschedu575unit/page/n11/mode/1up"]]},{"id":"extended-ida-day","name":"Ida Day","role":"Probable mother of Delorma","evidence":"Unconfirmed connection","year":"Birth year unknown","branch":"mom","sources":[]},{"id":"extended-frederick-kruckeberg","name":"Frederick Kruckeberg","role":"Henry\u2019s father \u00b7 candidate branch","evidence":"Original census + published history; broader link provisional","year":"Birth year unknown","branch":"mom","sources":[["1870 census \u00b7 Aurora Township, household 44","https://archive.org/details/populationschedu0716unit/page/n404/mode/1up"],["1860 census \u00b7 Aurora Township, p. 9","https://archive.org/details/populationschedu575unit/page/n11/mode/1up"]]},{"id":"extended-jacob-day","name":"Jacob Day","role":"Ida\u2019s father \u00b7 candidate branch","evidence":"Unconfirmed connection","year":"Birth year unknown","branch":"mom","sources":[]},{"id":"extended-mary-ann-day","name":"Mary Ann Day","role":"Ida\u2019s mother \u00b7 candidate branch","evidence":"Unconfirmed connection","year":"Birth year unknown","branch":"mom","sources":[]},{"id":"roy-r-gordon","name":"Roy R. Gordon","role":"Olive N. Toomire\u2019s husband","evidence":"William Gordon and Margaret Dennis named as parents in the 1916 marriage index","year":"Birth year unresolved","branch":"dad","sources":[]},{"id":"olive-n-toomire","name":"Olive N. Toomire","role":"Historical Toomire branch","evidence":"Historical census and marriage index; later family connection unproved","year":"Born 1893","branch":"dad","sources":[["1900 census \u00b7 St. Paris, ED 9, sheet 10A, lines 26\u201330","https://archive.org/details/12thcensusofpopu1245unit/page/n217/mode/1up"]]},{"id":"henry-lafayette-toomire","name":"Henry Lafayette Toomire","role":"Olive N. Toomire\u2019s father","evidence":"Census + obituaries","year":"1839\u20131916","branch":"dad","sources":[["1900 census \u00b7 St. Paris, ED 9, sheet 10A, lines 26\u201330","https://archive.org/details/12thcensusofpopu1245unit/page/n217/mode/1up"]]},{"id":"rachel-s-downey","name":"Rachel S. Downey","role":"Olive N. Toomire\u2019s mother","evidence":"Census + obituary","year":"Born 1847 or 1848","branch":"dad","sources":[["1900 census \u00b7 St. Paris, ED 9, sheet 10A, lines 26\u201330","https://archive.org/details/12thcensusofpopu1245unit/page/n217/mode/1up"]]},{"id":"william-toomire","name":"William Toomire","role":"Henry L. Toomire\u2019s father","evidence":"Family obituary support","year":"Birth year unknown","branch":"dad","sources":[["William\u2013Rebecca marriage transcription \u00b7 entry 2789","https://archive.org/details/champaigncountyo00cham/page/n450/mode/1up"]]},{"id":"rebecca-toomire","name":"Rebecca Toomire","role":"Henry L. Toomire\u2019s mother","evidence":"Two obituary notices","year":"1817\u20131911","branch":"dad","sources":[["William\u2013Rebecca marriage transcription \u00b7 entry 2789","https://archive.org/details/champaigncountyo00cham/page/n450/mode/1up"]]},{"id":"james-downey","name":"James Downey","role":"Rachel S. Downey\u2019s father","evidence":"Rachel\u2019s obituary","year":"Birth year unknown","branch":"dad","sources":[["James Downey\u2013Juliann Watt marriage transcription \u00b7 entry 3194","https://archive.org/details/champaigncountyo00cham/page/n294/mode/1up"]]},{"id":"julia-ann-watts","name":"Julia Ann Watts","role":"Rachel S. Downey\u2019s mother","evidence":"Obituary + marriage match","year":"1821\u20131897","branch":"dad","sources":[["James Downey\u2013Juliann Watt marriage transcription \u00b7 entry 3194","https://archive.org/details/champaigncountyo00cham/page/n294/mode/1up"]]},{"id":"william-gordon-roy-father","name":"William Gordon","role":"Roy\u2019s father in the 1916 marriage index","evidence":"Parent named in marriage index; original marriage entry not yet read","year":"Birth year unknown","branch":"dad","sources":[["1882 William Gordon and Lizzie Dennis marriage index","https://www.familysearch.org/ark:/61903/1:1:ZZ11-QHW2"]]},{"id":"margaret-dennis","name":"Margaret Dennis","role":"Roy\u2019s mother in the 1916 marriage index","evidence":"Parent named in marriage index; original marriage entry not yet read","year":"Birth year unknown","branch":"dad","sources":[["1882 William Gordon and Lizzie Dennis marriage index","https://www.familysearch.org/ark:/61903/1:1:ZZ11-QHW2"]]},{"id":"william-ephram-gordon-1943","name":"William Ephram Gordon","role":"1943 death record \u00b7 possible match to Roy\u2019s father","evidence":"Original death certificate inspected; identity match to Roy\u2019s father unproved","year":"Died 1943 \u00b7 age 95","branch":"dad","sources":[["1910 census candidate comparison \u00b7 identity unresolved","https://archive.org/details/13thcensus1910po1697unit/page/n941/mode/1up"],["West Virginia Archives death-register copy","https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Z5-G994"]]},{"id":"margaret-e-gordon-1943","name":"Margaret E. Gordon","role":"Wife named on William Ephram Gordon\u2019s death record","evidence":"Spouse named in the 1943 death certificate; Dennis identity unproved","year":"Age 91 in 1943","branch":"dad","sources":[["West Virginia Archives death-register copy","https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Z5-G994"]]},{"id":"wallace-gordon","name":"Wallace Gordon","role":"William Ephram Gordon\u2019s recorded father","evidence":"Father reported on son\u2019s 1943 death certificate","year":"Birth year unknown","branch":"dad","sources":[["West Virginia Archives death-register copy","https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Z5-G994"]]},{"id":"lavina-mceldowney","name":"Lavina McEldowney","role":"William Ephram Gordon\u2019s recorded mother","evidence":"Mother reported on son\u2019s 1943 death certificate","year":"Birth year unknown","branch":"dad","sources":[["West Virginia Archives death-register copy","https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Z5-G994"]]},{"id":"chester-lavina-1852","name":"Lavina Gordon (1852 deed)","role":"East Nantmeal taxpayer \u00b7 candidate identity","evidence":"Documented in Chester County records","year":"Deceased by July 1852","branch":"research","sources":[]},{"id":"chester-levina-1820","name":"Levina Gordon (1820\u201321)","role":"East Nantmeal taxpayer \u00b7 candidate identity","evidence":"Documented in Chester County records","year":"Six acres in 1820","branch":"research","sources":[["1820 tax index, source page 160","https://www.chesco.org/DocumentCenter/View/46678/1820-Chester-County-Tax-Index-A-Z"],["1821 septennial census index","https://www.chesco.org/DocumentCenter/View/4149/Pennsylvania-Septennial-Census-Returns-1793-1856-Index-F-G"]]},{"id":"magdalena-wampole-gordon","name":"Magdalena Wampole Gordon","role":"Wampole daughter \u00b7 Gordon marriage details unconfirmed","evidence":"Documented in Chester County records","year":"Estate opened 1845","branch":"research","sources":[["Recorded deeds O-3 pp. 387\u2013389 and Y-6 p. 577","https://searchiqs.com/pachs/"]]},{"id":"adam-hethery","name":"Adam Hethery","role":"East Nantmeal weaver, farmer and estate administrator","evidence":"Documented in Chester County records","year":"Will proved Dec. 1846","branch":"research","sources":[["1804 Chester tax index, source p. 487","https://www.chesco.org/DocumentCenter/View/82163/1804-Chester-County-Tax-Index-A-Z"]]},{"id":"david-hethery","name":"David Hethery","role":"Adam\u2019s son \u00b7 buyer at the 1852 tax sale","evidence":"Documented in Chester County records","year":"In East Nantmeal, 1852","branch":"research","sources":[]},{"id":"elizabeth-hethery","name":"Elizabeth Hethery","role":"Adam\u2019s mother \u00b7 of West Nantmeal","evidence":"Documented in Chester County records","year":"Will proved July 1837","branch":"research","sources":[]},{"id":"elias-wampole","name":"Elias Wampole","role":"Magdalena\u2019s father","evidence":"Documented in Chester County records","year":"Named in 1815 will","branch":"research","sources":[["1817 deed O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"barbara-crey-wampole","name":"Barbara Crey Wampole","role":"Magdalena\u2019s mother \u00b7 daughter of John Crey","evidence":"Documented in Chester County records","year":"Named in 1817 deed","branch":"research","sources":[["1817 deed O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"george-wampole","name":"George Wampole","role":"Magdalena\u2019s uncle \u00b7 West Nantmeal farmer","evidence":"Documented in Chester County records","year":"Will proved June 1815","branch":"research","sources":[]},{"id":"john-crey","name":"John Crey","role":"Magdalena\u2019s maternal grandfather","evidence":"Documented in Chester County records","year":"Named in 1817 deed","branch":"research","sources":[["1817 deed O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"john-wampole","name":"John Wampole","role":"Brother of Magdalena","evidence":"Documented in Chester County records","year":"Named in 1847 audit","branch":"research","sources":[["1817 deed, O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"mary-wampole-horn","name":"Mary Wampole Horn","role":"Sister of Magdalena \u00b7 David Horn\u2019s wife","evidence":"Documented in Chester County records","year":"Named in 1847 audit","branch":"research","sources":[["1817 deed, O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"hannah-wampole-horne","name":"Hannah Wampole Horne","role":"Sister of Magdalena \u00b7 Samuel Horne\u2019s wife","evidence":"Documented in Chester County records","year":"Named in 1847 audit","branch":"research","sources":[["1817 deed, O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"barbara-wampole-pawling","name":"Barbara Wampole Pawling","role":"Sister of Magdalena \u00b7 Isaac Pawling\u2019s wife","evidence":"Documented in Chester County records","year":"Named in 1847 audit","branch":"research","sources":[["1817 deed, O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"elizabeth-wampole-long","name":"Elizabeth Wampole Long","role":"Sister of Magdalena \u00b7 Joseph Long\u2019s wife","evidence":"Documented in Chester County records","year":"Named in 1847 audit","branch":"research","sources":[["1817 deed, O-3 pp. 387\u2013389","https://searchiqs.com/pachs/"]]},{"id":"extended-sophia-meyer-kruckeberg","name":"Sophia Meyer Kruckeberg","role":"Henry\u2019s likely mother \u00b7 provisional branch","evidence":"Original censuses + family history","year":"Born c. 1834","branch":"mom","sources":[["1860 census \u00b7 Aurora Township, p. 9","https://archive.org/details/populationschedu575unit/page/n11/mode/1up"],["1870 census \u00b7 Aurora Township, household 44","https://archive.org/details/populationschedu0716unit/page/n404/mode/1up"]]},{"id":"gerald-doyle-oklahoma-1940","name":"Gerald Doyle","role":"Father of the Oklahoma Truman; connection to this family is unproved","evidence":"Original 1940 census; overall maternal link provisional","year":"Born c. 1912","branch":"mom","sources":[]},{"id":"callie-doyle-oklahoma-1940","name":"Callie Doyle","role":"Likely mother of the Oklahoma Truman; connection to this family is unproved","evidence":"Original census: Gerald\u2019s wife; maternity inferred","year":"Born c. 1916","branch":"mom","sources":[]}],"edges":[{"a":"carl-nielson","b":"diane-bradley","label":"Father","kind":"confirmed"},{"a":"ordena-nielson","b":"diane-bradley","label":"Mother","kind":"confirmed"},{"a":"diane-bradley","b":"extended-duane-dale-nielsen","label":"Siblings","kind":"sibling"},{"a":"diane-bradley","b":"extended-delvin-lee-nielsen","label":"Siblings","kind":"sibling"},{"a":"extended-delorma-albert-kruckeberg","b":"ordena-nielson","label":"Possible parent","kind":"candidate"},{"a":"extended-minnie-vietze","b":"ordena-nielson","label":"Possible parent","kind":"candidate"},{"a":"extended-henry-kruckeberg","b":"extended-delorma-albert-kruckeberg","label":"Parent in provisional branch","kind":"candidate"},{"a":"extended-ida-day","b":"extended-delorma-albert-kruckeberg","label":"Parent in provisional branch","kind":"candidate"},{"a":"extended-frederick-kruckeberg","b":"extended-henry-kruckeberg","label":"Father in provisional branch","kind":"candidate"},{"a":"extended-jacob-day","b":"extended-ida-day","label":"Parent in provisional branch","kind":"candidate"},{"a":"extended-mary-ann-day","b":"extended-ida-day","label":"Parent in provisional branch","kind":"candidate"},{"a":"henry-lafayette-toomire","b":"olive-n-toomire","label":"Father","kind":"confirmed"},{"a":"rachel-s-downey","b":"olive-n-toomire","label":"Mother","kind":"confirmed"},{"a":"william-toomire","b":"henry-lafayette-toomire","label":"Father","kind":"confirmed"},{"a":"rebecca-toomire","b":"henry-lafayette-toomire","label":"Mother","kind":"confirmed"},{"a":"james-downey","b":"rachel-s-downey","label":"Father","kind":"confirmed"},{"a":"julia-ann-watts","b":"rachel-s-downey","label":"Mother","kind":"confirmed"},{"a":"roy-r-gordon","b":"olive-n-toomire","label":"Spouses \u00b7 1916 index","kind":"confirmed"},{"a":"william-gordon-roy-father","b":"roy-r-gordon","label":"Father \u00b7 marriage index","kind":"confirmed"},{"a":"margaret-dennis","b":"roy-r-gordon","label":"Mother \u00b7 marriage index","kind":"confirmed"},{"a":"william-gordon-roy-father","b":"william-ephram-gordon-1943","label":"Possible same person \u00b7 unproved","kind":"candidate"},{"a":"margaret-dennis","b":"margaret-e-gordon-1943","label":"Possible same person \u00b7 unproved","kind":"candidate"},{"a":"wallace-gordon","b":"william-ephram-gordon-1943","label":"Father \u00b7 death certificate","kind":"confirmed"},{"a":"lavina-mceldowney","b":"william-ephram-gordon-1943","label":"Mother \u00b7 death certificate","kind":"confirmed"},{"a":"william-ephram-gordon-1943","b":"margaret-e-gordon-1943","label":"Spouses \u00b7 death certificate","kind":"confirmed"},{"a":"magdalena-wampole-gordon","b":"john-wampole","label":"Documented sibling","kind":"confirmed"},{"a":"magdalena-wampole-gordon","b":"mary-wampole-horn","label":"Documented sibling","kind":"confirmed"},{"a":"magdalena-wampole-gordon","b":"hannah-wampole-horne","label":"Documented sibling","kind":"confirmed"},{"a":"magdalena-wampole-gordon","b":"barbara-wampole-pawling","label":"Documented sibling","kind":"confirmed"},{"a":"magdalena-wampole-gordon","b":"elizabeth-wampole-long","label":"Documented sibling","kind":"confirmed"},{"a":"elias-wampole","b":"magdalena-wampole-gordon","label":"Father","kind":"confirmed"},{"a":"barbara-crey-wampole","b":"magdalena-wampole-gordon","label":"Mother","kind":"confirmed"},{"a":"john-crey","b":"barbara-crey-wampole","label":"Father","kind":"confirmed"},{"a":"george-wampole","b":"elias-wampole","label":"Brothers","kind":"confirmed"},{"a":"elizabeth-hethery","b":"adam-hethery","label":"Mother","kind":"confirmed"},{"a":"adam-hethery","b":"david-hethery","label":"Father","kind":"confirmed"},{"a":"adam-hethery","b":"magdalena-wampole-gordon","label":"Administered her estate (not kinship)","kind":"association"},{"a":"david-hethery","b":"chester-lavina-1852","label":"Bought land at tax sale (not kinship)","kind":"association"},{"a":"chester-levina-1820","b":"chester-lavina-1852","label":"Possible same person; land also unproved","kind":"candidate"},{"a":"chester-lavina-1852","b":"lavina-mceldowney","label":"Possible same person; no direct match","kind":"candidate"},{"a":"extended-sophia-meyer-kruckeberg","b":"extended-henry-kruckeberg","label":"Likely mother \u00b7 records agree","kind":"candidate"},{"a":"gerald-doyle-oklahoma-1940","b":"maternal-grandfather","label":"Father of Oklahoma Truman \u00b7 1940 census","kind":"candidate"},{"a":"callie-doyle-oklahoma-1940","b":"maternal-grandfather","label":"Likely mother of Oklahoma Truman","kind":"candidate"}]};
-const positions={"roy-r-gordon":[6659,800],"olive-n-toomire":[569,989],"henry-lafayette-toomire":[424,1178],"rachel-s-downey":[712,1178],"william-toomire":[135,1366],"rebecca-toomire":[424,1366],"james-downey":[712,1366],"julia-ann-watts":[1001,1366],"william-gordon-roy-father":[6370,989],"margaret-dennis":[6659,989],"william-ephram-gordon-1943":[1722,1178],"margaret-e-gordon-1943":[2011,1178],"wallace-gordon":[1579,1366],"lavina-mceldowney":[1868,1366],"oliver-w-parker":[6370,800],"olive-lucile-parker":[6081,800],"diane-bradley":[12600,611],"carl-nielson":[12889,800],"ordena-nielson":[12600,800],"extended-delorma-albert-kruckeberg":[12600,989],"extended-minnie-vietze":[12889,989],"extended-henry-kruckeberg":[12456,1178],"extended-ida-day":[12889,1178],"extended-frederick-kruckeberg":[12311,1366],"extended-jacob-day":[12889,1366],"extended-mary-ann-day":[13178,1366],"extended-duane-dale-nielsen":[7259,1366],"extended-delvin-lee-nielsen":[11879,1366],"extended-sophia-meyer-kruckeberg":[12457,1555],"maternal-grandfather":[11156,611],"gerald-doyle-oklahoma-1940":[10868,800],"callie-doyle-oklahoma-1940":[11156,800],"chester-lavina-1852":[14342,1366],"chester-levina-1820":[14638,1366],"magdalena-wampole-gordon":[14878,1010],"adam-hethery":[15428,1010],"david-hethery":[15428,820],"elizabeth-hethery":[15428,655],"elias-wampole":[14358,820],"barbara-crey-wampole":[14658,820],"george-wampole":[14358,655],"john-crey":[14658,655],"john-wampole":[13778,410],"mary-wampole-horn":[14078,410],"hannah-wampole-horne":[14378,410],"barbara-wampole-pawling":[14678,410],"elizabeth-wampole-long":[14978,410]};
-const root=document.getElementById('gordon-atlas'),svg=root.querySelector('svg'),world=root.querySelector('.world'),panel=root.querySelector('.panel'),results=root.querySelector('.results'),people=new Map(data.people.map(p=>[p.id,p])),ns='http://www.w3.org/2000/svg';
-const maxY=Math.max(...Object.values(positions).map(p=>p[1]));for(const p of Object.values(positions))p[1]=maxY-p[1]+70;
-const compact={
- 'roy-r-gordon':[470,985],'olive-n-toomire':[790,985],
- 'william-gordon-roy-father':[470,835],'margaret-dennis':[790,835],
- 'william-ephram-gordon-1943':[470,685],'margaret-e-gordon-1943':[790,685],
- 'wallace-gordon':[150,535],'lavina-mceldowney':[470,535]};
-let scale=1,tx=0,ty=0,selected=null,viewMode='home',scope='all',lastTap=null,layout=positions,visible=new Set(data.people.map(p=>p.id));
-const panelWrap=root.querySelector('.panel-wrap'), phone=()=>svg.clientWidth<=640;
-const mobileGordon=new Set(Object.keys(compact));
-const scopes={gordon:'Gordon line',dad:'Paternal',mom:'Maternal',all:'All historical branches',chester:'Chester County leads'};
-const scopeAnchors={gordon:'wallace-gordon',dad:'roy-r-gordon',mom:'carl-nielson',all:'roy-r-gordon',chester:'magdalena-wampole-gordon'};
-function matches(p,next){return next==='all'||(next==='gordon'&&(phone()?mobileGordon.has(p.id):Object.hasOwn(compact,p.id)))||(next==='chester'&&p.branch==='research')||((next==='dad'||next==='mom')&&p.branch===next);}
-function closePerson(){panelWrap.classList.remove('is-open');}
-function setScope(next){scope=next;root.dataset.scope=next;visible=new Set(data.people.filter(p=>matches(p,next)).map(p=>p.id));layout=next==='gordon'?compact:positions;selected=null;closePerson();drawTree();for(const b of root.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',String(b.dataset.view===next));root.querySelector('.view-summary').textContent=scopes[next]+' · '+visible.size+' people'+(next==='gordon'?(phone()?' · Tap a card for related people.':' · Dashed links are unconfirmed.'):'');home();}
-function focusPerson(id){if(!visible.has(id)){const branch=people.get(id)?.branch;setScope(branch==='research'?'chester':['mom','dad'].includes(branch)?branch:'all');}select(id,true);}
-root.querySelector('[data-close-person]').onclick=()=>{closePerson();lastTap?.focus?.({preventScroll:true});};
-function el(tag,attrs={},text){const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text)n.textContent=text;return n;}
-function update(){world.setAttribute('transform',`translate(${tx} ${ty}) scale(${scale})`);}
-function fit(){const pts=[...visible].map(id=>layout[id]);const minX=Math.min(...pts.map(p=>p[0]))-145,maxX=Math.max(...pts.map(p=>p[0]))+145,minY=Math.min(...pts.map(p=>p[1]))-65,maxY=Math.max(...pts.map(p=>p[1]))+65;viewMode='fit';scale=Math.min(svg.clientWidth/(maxX-minX),svg.clientHeight/(maxY-minY),1.12)*.91;tx=(svg.clientWidth-(maxX+minX)*scale)/2;ty=(svg.clientHeight-(maxY+minY)*scale)/2;update();}
-function home(){viewMode='home';const id=visible.has(scopeAnchors[scope])?scopeAnchors[scope]:visible.values().next().value;const p=layout[id];scale=Math.min(1.02,Math.max(.76,svg.clientWidth/440));tx=svg.clientWidth/2-p[0]*scale;ty=svg.clientHeight*(scope==='gordon'?.72:.52)-p[1]*scale;update();}
-function zoom(f,x=svg.clientWidth/2,y=svg.clientHeight/2){viewMode='custom';const n=Math.min(3,Math.max(.02,scale*f));tx=x-(x-tx)*n/scale;ty=y-(y-ty)*n/scale;scale=n;update();}
-function textLine(s){const p=document.createElement('p');p.textContent=s;panel.append(p);}
-function links(arr,container){for(const[label,url]of arr||[]){const li=document.createElement('li'),a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);container.append(li);}}
-const evidenceRecords=[{"title":"Wallace and Lavina in the 1943 West Virginia record","status":"Named in William Ephram Gordon\u2019s death record; their origins are not established.","people":["wallace-gordon","lavina-mceldowney","william-ephram-gordon-1943","margaret-e-gordon-1943"],"fields":[["Father","Wallace Gordon"],["Mother","Lavina McEldowney"],["Reported origins","Holland and Scotland, respectively. Neither report is independently confirmed."]],"caveat":"The William named in this certificate has not been proved to be the William named as Roy\u2019s father.","sources":[["West Virginia Archives death-register copy","https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Z5-G994"]]},{"title":"The 1882 Belmont County marriage index","status":"A candidate record, not an identification.","people":["william-gordon-roy-father","margaret-dennis","william-ephram-gordon-1943"],"fields":[["Indexed names","William Gordon and Lizzie Dennis"],["Location","Belmont County, Ohio"]],"caveat":"The link between the couple in this index and Roy\u2019s parents remains unproved.","sources":[["1882 William Gordon and Lizzie Dennis marriage index","https://www.familysearch.org/ark:/61903/1:1:ZZ11-QHW2"]]},{"title":"The Chester County cluster","status":"Separate historical leads, not a merged family.","people":["chester-lavina-1852","chester-levina-1820","magdalena-wampole-gordon","adam-hethery","david-hethery"],"fields":[["Location","East Nantmeal, Chester County, Pennsylvania"]],"caveat":"Similar names and documented dealings do not establish kinship or show that the two women named Lavina were the same person.","sources":[]}];
-function showEvidence(target, records, expand=false){
-  if(!records.length)return;
-  for(const record of records){
-    const block=document.createElement('details');block.className='evidence-card';block.open=expand;
-    const label=document.createElement('summary');label.textContent=record.title;block.append(label);
-    const status=document.createElement('p');status.className='text-small';status.textContent=record.status;block.append(status);
-    const fields=document.createElement('dl');
-    for(const [name,value] of record.fields){
-      const term=document.createElement('dt'),definition=document.createElement('dd');
-      term.textContent=name;definition.textContent=value;fields.append(term,definition);
-    }
-    block.append(fields);
-    if(record.caveat){const p=document.createElement('p');p.textContent=record.caveat;block.append(p);}
-    if(record.sources?.length){const ul=document.createElement('ul');links(record.sources,ul);block.append(ul);}
-    target.append(block);
+'use strict';
+(() => {
+const main=document.querySelector('main'), nav=document.querySelector('#branches'), catalogue=document.querySelector('#catalogue'), directory=document.querySelector('#directory'), search=document.querySelector('#search');
+const people=new Map(data.people.map(person=>[person.id,person]));
+const gordon=['william-ephram-gordon-1943','wallace-gordon','lavina-mceldowney','margaret-e-gordon-1943','roy-r-gordon','olive-n-toomire','william-gordon-roy-father','margaret-dennis'];
+const branches={
+ gordon:{title:'Gordon',long:'Gordon line',description:'Browse the central Gordon records. Possible matches are kept separate until the evidence connects them.'},
+ dad:{title:'Paternal',long:'Paternal branches',description:'Gordon, Toomire, Downey, and Parker historical profiles.'},
+ mom:{title:'Maternal',long:'Maternal branches',description:'Nielsen, Kruckeberg, Bradley, and Doyle records. Candidate connections are labeled separately.'},
+ research:{title:'Research',long:'Chester County research',description:'A separate historical cluster. Similar names and documented dealings do not establish family relationships.'},
+ all:{title:'All people',long:'All historical profiles',description:'Browse every person by branch. Select a name to see their family connections and evidence.'}
+};
+const labels={dad:'Paternal',mom:'Maternal',research:'Chester County research'};
+const byGroup={
+ dad:[['Gordon & Toomire',p=>!p.id.includes('parker')],['Parker',p=>p.id.includes('parker')]],
+ mom:[['Doyle research',p=>p.id.includes('doyle')||p.id==='maternal-grandfather'],['Nielsen, Bradley & Kruckeberg',p=>!p.id.includes('doyle')&&p.id!=='maternal-grandfather']],
+ research:[['Chester County research',()=>true]]
+};
+const el=(tag,text,cls)=>{
+ const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;
+};
+const route=(branch,id)=>'?branch='+encodeURIComponent(branch)+(id?'#'+encodeURIComponent(id):'');
+function link(text,branch,id,cls){
+ const a=el('a',text,cls);a.href=route(branch,id);a.dataset.route='true';return a;
+}
+function view(){
+ const params=new URLSearchParams(location.search), raw=params.get('branch');
+ let id;
+ try{id=decodeURIComponent(location.hash.slice(1));}catch{id='';}
+ if(!people.has(id))id=null;
+ if(!raw&&!location.hash)id=gordon[0];
+ const requested=Object.hasOwn(branches,raw)?raw:null;
+ const inferred=id?(gordon.includes(id)?'gordon':people.get(id).branch):'gordon';
+ return {branch:requested&&(!id||includes(requested,people.get(id)))?requested:inferred,id};
+}
+let state;
+function includes(branch,p){return branch==='all'||(branch==='gordon'?gordon.includes(p.id):p.branch===branch);}
+function date(p){
+ if(!p.year||/^(?:Birth year|Dates) unknown$/.test(p.year))return 'Dates unknown';
+ return p.year;
+}
+const sortNames=(a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:'base'});
+const matches=(p,q)=>q.every(w=>(p.name+' '+p.id+' '+p.role).toLowerCase().includes(w));
+function groups(branch,query=[]){
+ const pool=data.people.filter(p=>includes(branch,p)&&matches(p,query));
+ if(branch==='gordon')return [
+  ['1943 West Virginia record','dad',gordon.slice(0,4).map(id=>people.get(id)).filter(p=>pool.includes(p))],
+  ['1916 Ohio marriage index','dad',gordon.slice(4).map(id=>people.get(id)).filter(p=>pool.includes(p))]
+ ];
+ if(branch==='all')return Object.keys(labels).map(b=>[labels[b],b,pool.filter(p=>p.branch===b).sort(sortNames)]);
+ return byGroup[branch].map(([label,condition])=>[label,branch,pool.filter(condition).sort(sortNames)]);
+}
+function list(into,branch,query=[]){
+ const groupList=groups(branch,query).filter(([, ,ps])=>ps.length);
+ for(const [title,tone,ps] of groupList){
+  const sec=el('section',undefined,'group branch-'+tone);sec.append(el('h3',title));
+  const ul=el('ul');
+  for(const p of ps){
+   const a=link(p.name,branch,p.id,'list-person');
+   if(state.id===p.id)a.setAttribute('aria-current','page');
+   a.append(el('span',date(p)));
+   const li=el('li');li.append(a);ul.append(li);
   }
+  sec.append(ul);into.append(sec);
+ }
+ if(!groupList.length)into.append(el('p','No people match that search.'));
 }
-showEvidence(root.querySelector('.evidence-records'),evidenceRecords);
-
-function select(id,center=false){selected=id;const p=people.get(id);panelWrap.classList.add('is-open');panelWrap.scrollTop=0;world.querySelectorAll('.person').forEach(n=>n.classList.toggle('selected',n.dataset.id===id));world.querySelectorAll('.edge').forEach((n,i)=>n.classList.toggle('active',n.dataset.a===id||n.dataset.b===id));panel.replaceChildren();const h=document.createElement('h3');h.textContent=p.name;panel.append(h);textLine([p.year,p.role,p.evidence].filter(Boolean).join(' · '));if(['william-ephram-gordon-1943','margaret-e-gordon-1943','wallace-gordon','lavina-mceldowney'].includes(id))textLine('1943 record family: identity match to Roy’s parents is unproved.');if(['roy-r-gordon','olive-n-toomire','henry-lafayette-toomire','rachel-s-downey','william-toomire','rebecca-toomire','james-downey','julia-ann-watts','william-gordon-roy-father','margaret-dennis'].includes(id))textLine('The connection from this family to the later Gordon family remains unproved.');for(const n of p.notes||[])textLine(n);showEvidence(panel,evidenceRecords.filter(r=>r.people.includes(id)));const list=document.createElement('ul');links(p.sources,list);panel.append(list);const rel=document.createElement('ul');for(const e of data.edges.filter(e=>e.a===id||e.b===id)){const li=document.createElement('li'),b=document.createElement('button');b.className='btn';b.textContent=people.get(e.a===id?e.b:e.a).name;b.onclick=()=>focusPerson(e.a===id?e.b:e.a);li.append(b,document.createTextNode(' · '+e.label+' · '+(e.kind==='candidate'?'UNPROVED / CANDIDATE':e.kind==='confirmed'?'Documented relationship':e.kind==='association'?'Documented association · NOT KINSHIP':e.kind)));const src=document.createElement('ul');links(e.sources,src);li.append(src);rel.append(li);}panel.append(rel);if(center){viewMode='custom';scale=1;tx=svg.clientWidth/2-layout[id][0];ty=svg.clientHeight/2-layout[id][1];update();}}
-function drawTree(){world.replaceChildren();
-for(const e of data.edges){if(!visible.has(e.a)||!visible.has(e.b))continue;const a=layout[e.a],b=layout[e.b],mid=(a[1]+b[1])/2;let route=`M${a[0]} ${a[1]} C${a[0]} ${mid},${b[0]} ${mid},${b[0]} ${b[1]}`;if(scope!=='gordon'&&['wallace-gordon','lavina-mceldowney'].includes(e.a)&&e.b==='william-ephram-gordon-1943'){route=`M${a[0]} ${a[1]+45} V${mid} H${b[0]} V${b[1]-45}`;}if(scope!=='gordon'&&e.a==='william-ephram-gordon-1943'&&e.b==='margaret-e-gordon-1943'){route=`M${a[0]+125} ${a[1]} H${b[0]-125}`;}const path=el('path',{d:route,'data-a':e.a,'data-b':e.b,class:'edge '+e.kind+' branch-'+(people.get(e.a).branch===people.get(e.b).branch?people.get(e.a).branch:people.get(e.a).branch==='shared'?people.get(e.b).branch:people.get(e.b).branch==='shared'?people.get(e.a).branch:'shared')});path.append(el('title',{},people.get(e.a).name+' → '+people.get(e.b).name+': '+e.label));world.append(path);}
-const gordonLine=new Set();
-const gordonLeads=new Set(['roy-r-gordon','william-gordon-roy-father','william-ephram-gordon-1943','wallace-gordon']);
-for(const p of data.people){if(!visible.has(p.id))continue;const [x,y]=layout[p.id],g=el('a',{href:'#'+p.id,class:'person branch-'+p.branch+(gordonLine.has(p.id)?' gordon-line':gordonLeads.has(p.id)?' gordon-line gordon-lead':'')+' '+(/candidate|unproved|possible/i.test(p.evidence+' '+p.role)?'candidate':''),'data-id':p.id,transform:`translate(${x-125} ${y-45})`,'aria-label':p.name+'; '+p.evidence});g.append(el('rect',{width:250,height:90,rx:8}));const words=p.name.split(' ');let rows=[''];for(const w of words){if((rows.at(-1)+' '+w).length>29)rows.push(w);else rows[rows.length-1]+=(rows.at(-1)?' ':'')+w;}rows.forEach((s,i)=>g.append(el('text',{x:12,y:22+i*17},s)));g.append(el('text',{x:12,y:77,class:'text-small'},p.year||p.evidence));g.onclick=e=>{e.preventDefault();if(!dragged||e.detail===0){lastTap=g;select(p.id);}};world.append(g);}
+function renderSidebar(){
+ const q=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ catalogue.classList.toggle('searching',q.length>0);
+ directory.replaceChildren();
+ if(q.length)directory.append(el('p','Results across all branches'));
+ list(directory,q.length?'all':state.branch,q);
 }
-for(const b of root.querySelectorAll('[data-view]'))b.onclick=()=>setScope(b.dataset.view);
-root.querySelector('[data-chester]').onclick=()=>setScope('chester');
-root.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>b.dataset.action==='fit'?fit():b.dataset.action==='home'?(closePerson(),home()):zoom(b.dataset.action==='in'?1.35:1/1.35));
-root.querySelector('input').oninput=e=>{results.replaceChildren();const q=e.target.value.trim().toLowerCase();if(!q)return;for(const p of data.people.filter(p=>(p.name+' '+p.role).toLowerCase().includes(q)).slice(0,16)){const b=document.createElement('button');b.className='btn';b.textContent=p.name;b.onclick=()=>{e.target.value='';results.replaceChildren();focusPerson(p.id);};results.append(b);}};
-svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.002),e.clientX-r.left,e.clientY-r.top);},{passive:false});
-const pointers=new Map();let dragged=false,start=null;
-svg.onpointerdown=e=>{if(!pointers.size){dragged=false;start=[e.clientX,e.clientY];}pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size>1)dragged=true;};
-svg.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const old=[...pointers.values()];const prev=pointers.get(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);const now=[...pointers.values()];if(Math.hypot(e.clientX-start[0],e.clientY-start[1])>7)dragged=true;if(dragged&&svg.setPointerCapture&&!svg.hasPointerCapture(e.pointerId)){try{svg.setPointerCapture(e.pointerId);}catch{}}if(now.length===2){const dist=a=>Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);const r=svg.getBoundingClientRect();zoom(dist(now)/Math.max(1,dist(old)),(now[0][0]+now[1][0])/2-r.left,(now[0][1]+now[1][1])/2-r.top);}else{if(dragged)viewMode='custom';tx+=e.clientX-prev[0];ty+=e.clientY-prev[1];update();}};
-svg.onpointerup=e=>{pointers.delete(e.pointerId);};svg.onpointercancel=e=>pointers.delete(e.pointerId);
-const fullButton=root.querySelector('[data-fullscreen]');
-function setExpanded(expanded){
-  root.classList.toggle('is-expanded',expanded);document.body.classList.toggle('tree-expanded',expanded);
-  const label=expanded?'Exit full screen':'Full screen';fullButton.setAttribute('aria-pressed',String(expanded));fullButton.setAttribute('aria-label',label);fullButton.title=label;fullButton.querySelector('[data-expand-label]').textContent=label;fullButton.querySelector('[data-expand-symbol]').textContent=expanded?'×':'⛶';
+function renderNav(){
+ nav.replaceChildren();
+ for(const [key,branch] of Object.entries(branches)){
+  const a=link(branch.title,key);
+  if(key===state.branch)a.setAttribute('aria-current','page');
+  nav.append(a);
+ }
 }
-fullButton.onclick=()=>setExpanded(!root.classList.contains('is-expanded'));
-document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(panelWrap.classList.contains('is-open')){closePerson();lastTap?.focus?.({preventScroll:true});}else if(root.classList.contains('is-expanded')){setExpanded(false);fullButton.focus({preventScroll:true});}});
-let lastWidth=svg.clientWidth,lastHeight=svg.clientHeight;
-new ResizeObserver(()=>{
-  const w=svg.clientWidth,h=svg.clientHeight;
-  if(viewMode==='home')home();else if(viewMode==='fit')fit();else{tx+=(w-lastWidth)/2;ty+=(h-lastHeight)/2;update();}
-  lastWidth=w;lastHeight=h;
-}).observe(svg);setScope('gordon');fit();root.familyTree={data,select:focusPerson,fit,setScope,getView:()=>({scale,tx,ty,scope,visible:[...visible]}),peopleCount:data.people.length,edgeCount:data.edges.length};
+function relation(edge,id){
+ if(edge.kind==='association')return 'Documented associations';
+ if(/^Possible same person/i.test(edge.label))return 'Possible identity matches';
+ if(/sibling|^Brothers$/i.test(edge.label))return 'Siblings';
+ if(/^Spouses/i.test(edge.label))return 'Spouse';
+ if(/^(Father|Mother|Likely mother|Possible parent|Parent in)/i.test(edge.label))return edge.b===id?'Parents':'Children';
+ return 'Other connections';
+}
+const relationshipOrder=['Parents','Spouse','Children','Siblings','Other connections','Possible identity matches','Documented associations'];
+function edgeNote(edge,id,section){
+ if(section==='Children'){
+  if(edge.kind==='candidate')return 'Possible child';
+  const source=edge.label.split(' · ')[1];return source?'Child · '+source:'Child';
+ }
+ if(section==='Possible identity matches')return 'Unproved identity match';
+ if(section==='Documented associations')return 'Association, not kinship';
+ if(edge.kind==='candidate'&&!/possible|likely|provisional/i.test(edge.label))return edge.label+' · unproved';
+ return edge.label;
+}
+function citationList(arr){
+ const ul=el('ul');
+ for(const [name,href] of arr||[]){
+  const u=new URL(href);if(u.protocol!=='https:')continue;
+  const li=el('li'),a=el('a',name);a.href=u.href;a.rel='noopener noreferrer';a.target='_blank';li.append(a);ul.append(li);
+ }
+ return ul;
+}
+function evidence(p){
+ const sec=el('section',undefined,'sources');sec.append(el('h2','Evidence'));
+ const entries=evidenceRecords.filter(r=>r.people.includes(p.id));
+ if(p.evidence)sec.append(el('p',p.evidence,'intro'));
+ for(const r of entries){
+  const card=el('details');
+  card.append(el('summary',r.title),el('p',r.status,'intro'));
+  const dl=el('dl');for(const [term,definition] of r.fields)dl.append(el('dt',term),el('dd',definition));
+  card.append(dl);
+  if(r.caveat)card.append(el('p',r.caveat,'intro'));
+  card.append(citationList(r.sources));sec.append(card);
+ }
+ const existing=new Set(entries.flatMap(r=>r.sources.map(s=>s[1])));
+ sec.append(citationList(p.sources.filter(s=>!existing.has(s[1]))));
+ return sec;
+}
+function profile(p){
+ const header=el('header',undefined,'hero branch-'+p.branch);
+ header.append(el('p',labels[p.branch],'eyebrow'),el('h1',p.name),el('p',date(p),'fact'),el('p',p.role,'profile-role'));
+ main.append(header);
+ const sec=el('section',undefined,'relationships');sec.append(el('h2','Family connections'));
+ const pairs=data.edges.filter(e=>e.a===p.id||e.b===p.id);
+ if(pairs.length){
+  const key=el('ul',undefined,'key');
+  for(const [type,label] of [['confirmed','Recorded'],['candidate','Unproved'],['association','Not kinship']]){
+   const li=el('li',undefined,type);li.append(el('i'),label);key.append(li);
+  }
+  sec.append(key);
+ }else sec.append(el('p','No connections are shown for this profile in the public edition.','intro'));
+ for(const section of relationshipOrder){
+  const relevant=pairs.filter(e=>relation(e,p.id)===section);if(!relevant.length)continue;
+  const tier=el('section',undefined,'tier'), cards=el('ul',undefined,'cards');
+  tier.append(el('h3',section));
+  for(const edge of relevant){
+   const other=people.get(edge.a===p.id?edge.b:edge.a);
+   const branch=includes(state.branch,other)?state.branch:other.branch;
+   const a=link(undefined,branch,other.id,'card branch-'+other.branch+' '+edge.kind);
+   a.append(el('strong',other.name),el('span',date(other)),el('span',edgeNote(edge,p.id,section),'edge-note'));
+   const li=el('li');li.append(a);cards.append(li);
+  }
+  tier.append(cards);sec.append(tier);
+ }
+ main.append(sec,evidence(p),link('Browse '+branches[state.branch].long,state.branch,null,'back'));
+}
+function branchHome(){
+ const branch=branches[state.branch], header=el('header',undefined,'hero');
+ header.append(el('p','People directory','eyebrow'),el('h1',branch.long),el('p',branch.description,'intro'));
+ const listing=el('div',undefined,'main-directory');list(listing,state.branch);
+ main.append(header,listing);
+}
+function render({move=false}={}){
+ state=view();main.replaceChildren();
+ if(state.id)profile(people.get(state.id));else branchHome();
+ document.title=state.id?people.get(state.id).name+' | Gordon family tree':'Gordon family tree | '+branches[state.branch].long;
+ renderNav();renderSidebar();
+ if(move){main.focus({preventScroll:true});window.scrollTo(0,0);}
+}
+document.addEventListener('click',event=>{
+ const a=event.target.closest('a[data-route]');
+ if(!a||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();history.pushState(null,'',a.href);search.value='';render({move:true});
+});
+search.addEventListener('input',renderSidebar);
+search.addEventListener('keydown',e=>{
+ if(e.key==='Enter'){const first=directory.querySelector('a');if(first){e.preventDefault();first.click();}}
+ if(e.key==='Escape'){search.value='';renderSidebar();}
+});
+window.addEventListener('popstate',()=>{search.value='';render();});
+render();
 })();
