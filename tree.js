@@ -10,6 +10,7 @@ const branches={
  research:{title:'Research',long:'Chester County research',description:'A separate historical cluster. Similar names and documented dealings do not establish family relationships.'},
  all:{title:'All people',long:'All historical profiles',description:'Browse every person by branch. Select a name to see their family connections and evidence.'}
 };
+const anchors={gordon:gordon[0],dad:'roy-r-gordon',mom:'diane-bradley',research:'magdalena-wampole-gordon'};
 const labels={dad:'Paternal',mom:'Maternal',research:'Chester County research'};
 const byGroup={
  dad:[['Gordon & Toomire',p=>!p.id.includes('parker')],['Parker',p=>p.id.includes('parker')]],
@@ -19,9 +20,9 @@ const byGroup={
 const el=(tag,text,cls)=>{
  const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;
 };
-const route=(branch,id)=>'?branch='+encodeURIComponent(branch)+(id?'#'+encodeURIComponent(id):'');
-function link(text,branch,id,cls){
- const a=el('a',text,cls);a.href=route(branch,id);a.dataset.route='true';return a;
+const route=(branch,id,view)=>'?branch='+encodeURIComponent(branch)+(view==='directory'?'&view=directory':'')+(id?'#'+encodeURIComponent(id):'');
+function link(text,branch,id,cls,view){
+ const a=el('a',text,cls);a.href=route(branch,id,view);a.dataset.route='true';return a;
 }
 function view(){
  const params=new URLSearchParams(location.search), raw=params.get('branch');
@@ -29,6 +30,7 @@ function view(){
  try{id=decodeURIComponent(location.hash.slice(1));}catch{id='';}
  if(!people.has(id))id=null;
  if(!raw&&!location.hash)id=gordon[0];
+ if(!id&&params.get('view')!=='directory'&&Object.hasOwn(anchors,raw))id=anchors[raw];
  const requested=Object.hasOwn(branches,raw)?raw:null;
  const inferred=id?(gordon.includes(id)?'gordon':people.get(id).branch):'gordon';
  return {branch:requested&&(!id||includes(requested,people.get(id)))?requested:inferred,id};
@@ -123,39 +125,72 @@ function evidence(p){
  sec.append(citationList(p.sources.filter(s=>!existing.has(s[1]))));
  return sec;
 }
+function relationshipCard(edge,section,p){
+ const other=people.get(edge.a===p.id?edge.b:edge.a);
+ const branch=includes(state.branch,other)?state.branch:other.branch;
+ const a=link(undefined,branch,other.id,'card branch-'+other.branch+' '+edge.kind);
+ a.append(el('strong',other.name),el('span',date(other)),el('span',edgeNote(edge,p.id,section),'edge-note'));
+ return a;
+}
+function treeView(p,pairs){
+ const section=el('section',undefined,'connected-tree branch-'+p.branch);
+ const title=el('h2','Family tree');section.append(title);
+ const mother=el('p','Tap any person to follow their branch. Dashed lines are unproved.','intro');section.append(mother);
+ const parents=pairs.filter(e=>relation(e,p.id)==='Parents');
+ const children=pairs.filter(e=>relation(e,p.id)==='Children');
+ function lane(entries,label,direction){
+  const div=el('div',undefined,'tree-generation '+direction);
+  div.append(el('h3',label));
+  const ul=el('ul',undefined,'tree-nodes');
+  for(const edge of entries){
+   const li=el('li',undefined,edge.kind==='candidate'?'unproved':'');
+   li.append(relationshipCard(edge,label,p));ul.append(li);
+  }
+  div.append(ul);return div;
+ }
+ if(parents.length)section.append(lane(parents,'Parents','tree-parents'));
+ const row=el('div',undefined,'tree-focus');
+ const subject=el('div',undefined,'tree-subject');
+ subject.append(el('span','Selected person'),el('strong',p.name),el('span',date(p)));row.append(subject);
+ section.append(row);
+ if(children.length)section.append(lane(children,'Children','tree-children'));
+ if(!parents.length&&!children.length)section.append(el('p','No parent or child is linked for this person in the public records shown here.','intro'));
+ return section;
+}
 function profile(p){
  const header=el('header',undefined,'hero branch-'+p.branch);
  header.append(el('p',labels[p.branch],'eyebrow'),el('h1',p.name),el('p',date(p),'fact'),el('p',p.role,'profile-role'));
  main.append(header);
- const sec=el('section',undefined,'relationships');sec.append(el('h2','Family connections'));
  const pairs=data.edges.filter(e=>e.a===p.id||e.b===p.id);
- if(pairs.length){
+ main.append(treeView(p,pairs));
+ const sections=relationshipOrder.filter(label=>!['Parents','Children'].includes(label));
+ const sec=el('section',undefined,'relationships');sec.append(el('h2','Other connections'));
+ const extras=pairs.filter(e=>sections.includes(relation(e,p.id)));
+ if(extras.length){
   const key=el('ul',undefined,'key');
   for(const [type,label] of [['confirmed','Recorded'],['candidate','Unproved'],['association','Not kinship']]){
    const li=el('li',undefined,type);li.append(el('i'),label);key.append(li);
   }
   sec.append(key);
- }else sec.append(el('p','No connections are shown for this profile in the public edition.','intro'));
- for(const section of relationshipOrder){
-  const relevant=pairs.filter(e=>relation(e,p.id)===section);if(!relevant.length)continue;
+ }
+ for(const section of sections){
+  const relevant=extras.filter(e=>relation(e,p.id)===section);if(!relevant.length)continue;
   const tier=el('section',undefined,'tier'), cards=el('ul',undefined,'cards');
   tier.append(el('h3',section));
   for(const edge of relevant){
-   const other=people.get(edge.a===p.id?edge.b:edge.a);
-   const branch=includes(state.branch,other)?state.branch:other.branch;
-   const a=link(undefined,branch,other.id,'card branch-'+other.branch+' '+edge.kind);
-   a.append(el('strong',other.name),el('span',date(other)),el('span',edgeNote(edge,p.id,section),'edge-note'));
-   const li=el('li');li.append(a);cards.append(li);
+   const li=el('li');li.append(relationshipCard(edge,section,p));cards.append(li);
   }
   tier.append(cards);sec.append(tier);
  }
- main.append(sec,evidence(p),link('Browse '+branches[state.branch].long,state.branch,null,'back'));
+ if(extras.length)main.append(sec);
+ main.append(evidence(p),link('Browse '+branches[state.branch].long,state.branch,null,'back','directory'));
 }
 function branchHome(){
  const branch=branches[state.branch], header=el('header',undefined,'hero');
  header.append(el('p','People directory','eyebrow'),el('h1',branch.long),el('p',branch.description,'intro'));
  const listing=el('div',undefined,'main-directory');list(listing,state.branch);
  main.append(header,listing);
+ if(Object.hasOwn(anchors,state.branch))header.append(link('Open visual tree',state.branch,anchors[state.branch],'back'));
 }
 function render({move=false}={}){
  state=view();main.replaceChildren();
