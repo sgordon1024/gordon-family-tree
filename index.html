@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101716">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Gordon family tree</title>
+<link rel="stylesheet" href="./tree.css"></head><body>
+<header><h1>Gordon family tree</h1><span>Public historical edition</span></header>
+<p id="mobile-tip">Explore the historical branches. Living people, uncertain recent identities, and private notes are omitted. Dashed links are unproved.</p>
+<div id="gordon-atlas">
+
+<nav class="branch-filters" aria-label="Tree views">
+<button type="button" data-view="gordon" aria-label="Gordon line" aria-pressed="false"><span class="wide-label">Gordon line</span><span class="short-label" aria-hidden="true">Gordon</span></button>
+<button type="button" data-view="dad" aria-label="Paternal" aria-pressed="false"><span class="wide-label">Paternal</span><span class="short-label" aria-hidden="true">Dad</span></button>
+<button type="button" data-view="mom" aria-label="Maternal" aria-pressed="false"><span class="wide-label">Maternal</span><span class="short-label" aria-hidden="true">Mom</span></button>
+<button type="button" data-view="all" aria-pressed="false">All</button>
+<button type="button" class="btn expansion" data-fullscreen aria-pressed="false" aria-label="Full screen" title="Full screen"><span aria-hidden="true" data-expand-symbol>⛶</span><span class="wide-label" data-expand-label>Full screen</span></button></nav><p class="view-summary text-small" aria-live="polite"></p>
+<div class="controls"><button class="btn" data-action="home" aria-label="Recenter tree">Recenter</button><button class="btn" data-action="fit" aria-label="Fit current branch">Fit</button><button type="button" class="btn" data-chester aria-label="Chester County leads">Research</button><button class="btn" data-action="in" aria-label="Zoom in">+</button><button class="btn" data-action="out" aria-label="Zoom out">−</button><label class="form-label">Find a person<input class="form-control" type="search" aria-label="Find a person" placeholder="Name or family"></label></div>
+<div class="results" aria-live="polite"></div>
+<div class="legend text-small">47 historical profiles · 43 connections · dashed = unconfirmed · dotted = not kinship · drag to pan, pinch or scroll to zoom</div>
+<div class="branch-key" aria-label="Branch colors"><span class="mom-key"><i aria-hidden="true"></i>Maternal</span><span class="dad-key"><i aria-hidden="true"></i>Paternal</span><span class="gordon-key"><i aria-hidden="true"></i>Gordon research</span><span class="shared-key"><i aria-hidden="true"></i>Shared</span></div>
+<p class="text-small chester-key"><strong>Chester County leads:</strong> Gold cards are a separate research cluster. Dotted lines show documented dealings, not relatives. Dashed lines show identity leads, not family relationships.</p><svg class="viewport" aria-label="Historical Gordon family branches. Search or select a person for evidence."><g class="world"></g></svg>
+<details class="evidence-index"><summary>Evidence records</summary><div class="evidence-records"></div></details>
+<section class="panel-wrap" aria-label="Person details"><button type="button" data-close-person aria-label="Close person details">Close</button><div class="panel" aria-live="polite">Select a person to see their records and relationship evidence.</div></section>
+<script src="./tree.js" defer></script></div>
+</body></html>
